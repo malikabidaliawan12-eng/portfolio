@@ -8,6 +8,7 @@ import type { ProjectsContent } from "@/components/home/sections/Projects";
 import type { ReviewsContent } from "@/components/home/sections/Reviews";
 import type { ServicesContent } from "@/components/home/sections/Services";
 import type { ToolsContent } from "@/components/home/sections/Tools";
+import type { WebsitesContent } from "@/components/home/sections/Websites";
 
 export const hero: HeroContent = {
   badge: "Explore my",
@@ -120,6 +121,46 @@ export const projects: ProjectsContent = {
         { title: "Employee of the Year, green", image: "/images/projects/employee-of-the-year-green.jpg" },
         { title: "Employee of the Year, gold", image: "/images/projects/employee-of-the-year-gold.jpg" },
       ],
+    },
+  ],
+};
+
+// Live websites I designed. Screenshots are in public/images/websites (1440×1000 home page shots).
+export const websites: WebsitesContent = {
+  title: "Websites",
+  lead: "Live websites I designed, from layout and branding to every page. Click any site to visit it.",
+  badge: "Designed by me",
+  visit: "Visit",
+  items: [
+    {
+      name: "MedSole RCM",
+      url: "https://medsolercm.com/",
+      type: "Medical billing & revenue cycle management",
+      image: "/images/websites/medsolercm.png",
+    },
+    {
+      name: "One O Seven RCM",
+      url: "https://oneosevenrcm.com/",
+      type: "Full-service medical billing",
+      image: "/images/websites/oneosevenrcm.png",
+    },
+    {
+      name: "ClaimMax RCM",
+      url: "https://claimmaxrcm.com/",
+      type: "Medical billing for healthcare practices",
+      image: "/images/websites/claimmaxrcm.png",
+    },
+    {
+      name: "Prime Therapy Billing",
+      url: "https://therapybillingcompany.com/",
+      type: "Billing for PT, OT, SLP, ABA & mental health",
+      image: "/images/websites/therapybillingcompany.png",
+    },
+    {
+      name: "iDental Billing",
+      url: "https://identalbilling.com/",
+      type: "Dental billing & RCM",
+      image: "/images/websites/identalbilling.png",
     },
   ],
 };

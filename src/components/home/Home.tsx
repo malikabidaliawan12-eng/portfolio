@@ -5,6 +5,7 @@ import Tools from "./sections/Tools";
 import Experience from "./sections/Experience";
 import Services from "./sections/Services";
 import Projects from "./sections/Projects";
+import Websites from "./sections/Websites";
 import Reviews from "./sections/Reviews";
 import Contact from "./sections/Contact";
 import * as content from "@/content/home";
@@ -23,6 +24,7 @@ export default function Home() {
         <Services {...content.services} />
       </PortraitStage>
       <Projects {...content.projects} />
+      <Websites {...content.websites} />
       <Reviews {...content.reviews} />
       <Contact {...content.contact} />
     </main>

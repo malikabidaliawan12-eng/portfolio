@@ -374,6 +374,86 @@ h1, h2, h3, h4 { font-weight: 300; }
   width: min(39vw, 540px);
 }
 
+/* ---------- Websites ---------- */
+.websites { position: relative; padding: 120px 0 130px; }
+.websites .wrap { text-align: center; }
+.websites-lead {
+  max-width: 34em;
+  margin: 22px auto 0;
+  font-size: clamp(1.15rem, 1.7vw, 1.35rem);
+  color: #cfe3df;
+}
+.site-list {
+  margin-top: 56px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 26px;
+  text-align: left;
+}
+.site { flex: 0 1 calc((100% - 52px) / 3); min-width: 0; overflow: hidden; }
+.site > a { display: flex; flex-direction: column; height: 100%; outline-offset: -4px; }
+.browser { margin: 14px 14px 0; border-radius: 12px; overflow: hidden; background: #fff; }
+.browser-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 12px;
+  background: #1c1c1c;
+}
+.browser-bar i { width: 9px; height: 9px; border-radius: 50%; background: #4a4a4a; }
+.browser-bar i:first-child { background: var(--yellow); }
+.browser-bar span {
+  flex: 1;
+  margin-left: 8px;
+  padding: 3px 10px;
+  border-radius: 99px;
+  background: #0b0b0b;
+  color: #9fb7b3;
+  font-family: var(--ui);
+  font-size: 0.72rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.browser-shot { position: relative; aspect-ratio: 1440 / 1000; overflow: hidden; }
+.browser-shot img { object-fit: cover; object-position: top; transition: scale 0.35s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.site-info { flex: 1; display: grid; align-content: start; gap: 6px; padding: 22px 26px 26px; }
+.site-badge {
+  justify-self: start;
+  margin-bottom: 6px;
+  padding: 3px 12px 4px;
+  border-radius: 99px;
+  background: var(--teal);
+  color: #fff;
+  font-family: var(--ui);
+  font-size: 0.78rem;
+}
+.site-info h3 { font-size: clamp(1.4rem, 2vw, 1.7rem); line-height: 1.15; letter-spacing: -0.02em; }
+.site-info p { color: #b9ceca; font-size: 1rem; }
+.site-visit {
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--yellow);
+  font-family: var(--ui);
+  font-size: 0.95rem;
+}
+.site > a:hover .site-visit { color: #fff; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .site > a:hover .browser-shot img { scale: 1.04; }
+}
+@media (max-width: 1100px) {
+  .site { flex-basis: calc((100% - 26px) / 2); }
+}
+@media (max-width: 700px) {
+  .websites { padding: 90px 0 100px; }
+  .site-list { margin-top: 40px; gap: 18px; }
+  .site { flex-basis: 100%; }
+  .site-info { padding: 18px 20px 22px; }
+}
+
 /* ---------- Reviews ---------- */
 .reviews {
   position: relative;
